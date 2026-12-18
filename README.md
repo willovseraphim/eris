@@ -24,7 +24,18 @@ The founding architecture and initial bootstrap began in October and November. T
 - Architecture review before choosing the runtime and models
 - Runtime integration and a unified operational interface
 
-See [the architecture overview](docs/architecture.md) and [the first build note](docs/build-log/2026-12-18.md).
+See [the architecture overview](docs/architecture.md).
+
+## Build log
+
+The first five entries are historical milestones recorded retrospectively on December 18, 2026. Subsequent entries document ongoing work.
+
+- [October 13 — Founding architecture](docs/build-log/2026-10-13.md)
+- [November 13 — Governed bootstrap](docs/build-log/2026-11-13.md)
+- [December 5 — Local-first infrastructure and recovery](docs/build-log/2026-12-05.md)
+- [December 8 — Knowledge and persistent memory](docs/build-log/2026-12-08.md)
+- [December 17 — Split encrypted storage](docs/build-log/2026-12-17.md)
+- [December 18 — Controlled storage qualification](docs/build-log/2026-12-18.md)
 
 I intend to document what works, what fails, why decisions were made, and how the relevant pieces can be reproduced safely. I am not trying to claim every component is novel. The value is in the integration, the reasoning, and the learning.
 
