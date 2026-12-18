@@ -1,18 +1,22 @@
 # Eris
 
-Eris is a personal, self-hosted AI project that I am building on ordinary hardware. It is an ongoing experiment in practical AI systems, user control, and portability.
+Eris is a **constitutional personal AI** project that I began in October 2026, building on earlier exploratory work. I am building her on ordinary, self-hosted hardware as an ongoing experiment in practical AI systems, human authority, and portability.
 
 ## What should survive a change of model?
 
 I want to be able to change the model behind Eris without having to start over with either her operating identity or my own accumulated context. That means treating these as distinct, governed assets rather than relying on the memory of one chatbot.
 
-Eris's constitution will describe what she can access, what she can do, and when she needs to stop and ask. My personal knowledge and Eris's operational identity will have separately governed storage. The project is still a work in progress, not an implementation of those aspirations in full.
+By constitutional AI, I mean that Eris operates under a readable, versioned set of principles and constraints: what she may access, what she can do on my behalf, when she must stop and ask, and how her actions can be inspected and recovered. These are design commitments to be enforced by the surrounding system, not merely instructions to a language model.
+
+My personal knowledge and Eris's operational identity will have separately governed storage. The constitution, identity, knowledge, and task state should outlast any particular model or runtime. The project is still a work in progress, not an implementation of those aspirations in full.
 
 ## Current checkpoint
 
 In a controlled qualification on December 18, 2026, both dedicated encrypted data volumes unlocked using TPM-backed authentication and their intended filesystem mounts, including the agent's home, were verified. Automatic activation across a fresh boot is still being qualified. This distinction matters: a successful test during a running session does not establish reliable unattended startup.
 
 ## Roadmap
+
+The founding architecture and initial bootstrap began in October and November. The following is the current build sequence:
 
 - Trusted boot and encrypted storage
 - Knowledge and persistent memory (Mnemosyne), including governed forgetting (Lethe)
