@@ -1,0 +1,16 @@
+# Local configuration or artifacts must never be committed by default.
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.agekey
+secrets/
+private/
+local/
+backups/
+*.log
+*.db
+*.sqlite*
+__pycache__/
