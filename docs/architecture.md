@@ -1,6 +1,20 @@
 # Architecture overview
 
-**Design intent, December 2026.** This is a conceptual map rather than a live deployment inventory or a claim of completed functionality.
+**Founded October 13, 2026. Current architecture checkpoint: December 2026.** This is a conceptual map rather than a live deployment inventory or a claim of completed functionality.
+
+## How the project developed
+
+| Period | Milestone | What was established |
+|---|---|---|
+| October 13, 2026 | Founding architecture | Defined the constitutional personal AI, human authority, model-independent identity, governed knowledge, protected originals, recoverable actions and an independently enforceable security boundary. This was the approved design baseline, not a completed implementation. |
+| November 12–13 | Governed bootstrap and implementation | Established a coordinated architecture, security, implementation, runbook and stewardship workflow; advanced a dedicated account and initial runtime bootstrap. The chosen harness remained replaceable. Not all planned runtime capabilities were qualified. |
+| Late November–December 5 | Operational infrastructure | Established local encrypted backups with representative restore checks, self-hosted media and personal cloud services, and migrated the primary personal document collection. Exhaustive recovery certification remained separate. |
+| December 8 | Knowledge and persistent memory | Established the workstream for governed knowledge, retrieval, semantic relationships, source attribution, durable memory and portable identity. Production ingestion was not yet established. |
+| December 17–18 | Trusted platform and recovery | Qualified the split encrypted storage foundation and passed a controlled TPM-backed unlock and mount test. Fresh-boot automation and remaining recovery qualification are still pending. |
+
+## System design
+
+Constitutional governance and human authority apply across the complete system. The physical platform provides the enforceable trust foundation; it does not define the constitution or Eris’s identity.
 
 ```
 Trusted platform and recovery
@@ -21,7 +35,7 @@ Argos: infrastructure observation alongside the build
 
 ## Principles
 
-1. Trust must start beneath the AI runtime. Validate platform identity, protect persistent data, and retain recovery paths.
+1. The constitution and human authority are foundational design commitments. Trust must also start beneath the AI runtime. Validate platform identity, protect persistent data, and retain recovery paths.
 2. Separate personal knowledge and the agent's own operational state; make access and provenance explicit.
 3. Treat memory as governed information, not unlimited automatic accumulation. Define retention, correction, forgetting, export, and recovery.
 4. Prefer portable contracts over a particular model or vendor. Choose the runtime after foundations and measured constraints are understood.
