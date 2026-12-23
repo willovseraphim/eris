@@ -36,6 +36,7 @@ The first five entries are historical milestones recorded retrospectively on Dec
 - [December 8 — Knowledge and persistent memory](docs/build-log/2026-12-08.md)
 - [December 17 — Split encrypted storage](docs/build-log/2026-12-17.md)
 - [December 18 — Controlled storage qualification](docs/build-log/2026-12-18.md)
+- [December 18 — Mnemosyne and Lethe: governed persistent memory](docs/build-log/2026-12-18-governed-memory.md)
 
 I intend to document what works, what fails, why decisions were made, and how the relevant pieces can be reproduced safely. I am not trying to claim every component is novel. The value is in the integration, the reasoning, and the learning.
 
