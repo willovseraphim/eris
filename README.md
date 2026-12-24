@@ -14,6 +14,8 @@ My personal knowledge and Eris's operational identity will have separately gover
 
 In a controlled qualification on December 18, 2026, both dedicated encrypted data volumes unlocked using TPM-backed authentication and their intended filesystem mounts, including the agent's home, were verified. Automatic activation across a fresh boot is still being qualified. This distinction matters: a successful test during a running session does not establish reliable unattended startup.
 
+On December 24, 2026, M05-C reached bounded implementation and synthetic positive qualification. Eris's currently selected runtime harness successfully invoked a synthetic action through an independently enforced control boundary; specific invalid requests were rejected, and audit, revocation, isolation, and restoration were verified. Remaining negative-control qualification is required before live activation. Runtime integration is paused for founding identity and constitutional development; this is not production acceptance. See [the M05-C build note](docs/build-log/2026-12-24-m05c-control-boundary.md).
+
 ## Roadmap
 
 The founding architecture and initial bootstrap began in October and November. The following is the current build sequence:
@@ -37,6 +39,7 @@ The first five entries are historical milestones recorded retrospectively on Dec
 - [December 17 — Split encrypted storage](docs/build-log/2026-12-17.md)
 - [December 18 — Controlled storage qualification](docs/build-log/2026-12-18.md)
 - [December 18 — Mnemosyne and Lethe: governed persistent memory](docs/build-log/2026-12-18-governed-memory.md)
+- [December 24 — M05-C: independent control and access boundary](docs/build-log/2026-12-24-m05c-control-boundary.md)
 
 I intend to document what works, what fails, why decisions were made, and how the relevant pieces can be reproduced safely. I am not trying to claim every component is novel. The value is in the integration, the reasoning, and the learning.
 
