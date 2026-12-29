@@ -40,6 +40,7 @@ The first five entries are historical milestones recorded retrospectively on Dec
 - [December 18 — Controlled storage qualification](docs/build-log/2026-12-18.md)
 - [December 18 — Mnemosyne and Lethe: governed persistent memory](docs/build-log/2026-12-18-governed-memory.md)
 - [December 24 — M05-C: independent control and access boundary](docs/build-log/2026-12-24-m05c-control-boundary.md)
+- [December 29 — Founding identity: continuity without replication](docs/build-log/2026-12-29-founding-identity.md)
 
 I intend to document what works, what fails, why decisions were made, and how the relevant pieces can be reproduced safely. I am not trying to claim every component is novel. The value is in the integration, the reasoning, and the learning.
 
