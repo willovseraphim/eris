@@ -30,3 +30,11 @@ This work advances infrastructure monitoring, not the activation of Eris or the 
 The point of keeping Argos small and deterministic is straightforward: I want to see what is happening independently of the intelligence that may eventually use those observations.
 
 Related: [Founding identity: continuity without replication](2026-12-29-founding-identity.md).
+
+## Recovery qualification update
+
+The stopped-mode backup path has now been qualified with an independently restored synthetic instance of the actual Mnemosyne schema. The 29 checks included newer Lethe policy replay before retrieval, denial of withdrawn, corrected, expired, or forgotten material, and refusal to release a recovery when the current policy evidence could not be established.
+
+A controlled invocation of the existing backup process captured the two historical logical-export generations; their manifests matched the protected originals, and the synthetic generation was independently retrieved and checksum-verified. Argos now distinguishes that capture, the prior isolated recovery qualification, and the absence of a fresh logical export while PostgreSQL remains intentionally stopped. It does not perform the backup or initiate a restore.
+
+This qualifies the stopped-mode recovery path, not continuous memory operation. A current production export mechanism and durable independent policy continuity remain prerequisites before always-on operation. No model, harness, or operational authority was activated.
