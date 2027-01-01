@@ -16,7 +16,7 @@ In a controlled qualification on December 18, 2026, both dedicated encrypted dat
 
 On December 24, 2026, M05-C reached bounded implementation and synthetic positive qualification. Eris's currently selected runtime harness successfully invoked a synthetic action through an independently enforced control boundary; specific invalid requests were rejected, and audit, revocation, isolation, and restoration were verified. Remaining negative-control qualification is required before live activation. Runtime integration is paused for founding identity and constitutional development; this is not production acceptance. See [the M05-C build note](docs/build-log/2026-12-24-m05c-control-boundary.md).
 
-On December 30, 2026, Founding Identity and Constitution v0.2 was ratified and the verified originals were placed in protected encrypted Core storage. The native runtime was subsequently placed on the protected Core. On December 31, the first bounded governed local conversation completed through the operator console, with the model and database stopped afterward. Durable conversation memory and broader runtime operation remain under qualification. See [ratification](docs/build-log/2026-12-30-constitution-ratified.md), [native placement](docs/build-log/2026-12-31-native-runtime-placement.md), and [the first governed conversation](docs/build-log/2026-12-31-first-governed-conversation.md).
+On December 30, 2026, Founding Identity and Constitution v0.2 was ratified and the verified originals were placed in protected encrypted Core storage. The native runtime was subsequently placed on the protected Core. On December 31, the first bounded governed local conversation completed through the operator console, with the model and database stopped afterward. On January 1, 2027, the same bounded conversation path gained verified routing between two local models and durable recall through a service restart. Broader runtime operation remains under qualification. See [ratification](docs/build-log/2026-12-30-constitution-ratified.md), [native placement](docs/build-log/2026-12-31-native-runtime-placement.md), and [the first governed conversation](docs/build-log/2026-12-31-first-governed-conversation.md), and [routed conversations and durable continuity](docs/build-log/2027-01-01-routed-conversation-continuity.md).
 
 ## Roadmap
 
@@ -47,6 +47,7 @@ The first five entries are historical milestones recorded retrospectively on Dec
 - [December 30 — Founding Identity and Constitution ratified](docs/build-log/2026-12-30-constitution-ratified.md)
 - [December 31 — Native runtime placement](docs/build-log/2026-12-31-native-runtime-placement.md)
 - [December 31 — First governed conversation](docs/build-log/2026-12-31-first-governed-conversation.md)
+- [January 1, 2027 — Routed conversations and durable continuity](docs/build-log/2027-01-01-routed-conversation-continuity.md)
 
 I intend to document what works, what fails, why decisions were made, and how the relevant pieces can be reproduced safely. I am not trying to claim every component is novel. The value is in the integration, the reasoning, and the learning.
 
